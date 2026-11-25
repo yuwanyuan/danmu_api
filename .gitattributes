@@ -2,3 +2,6 @@
 # 原因：Actions 使用的 GITHUB_TOKEN 没有 workflow 权限，
 # 无法推送 .github/workflows 的变更，因此本仓库的 workflow 不跟随上游。
 .github/** merge=ours
+
+danmu_api/sources/animeko.js whitespace=cr-at-eol
+danmu_api/utils/merge-util.js whitespace=cr-at-eol
